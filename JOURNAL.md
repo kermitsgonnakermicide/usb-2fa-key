@@ -24,3 +24,13 @@ I then created the schematic, which took quite a long time because I wanted to m
 anyways, I'll probably start on the routing right away and will update you in a couple hours!
   
 
+## 10/8/2025 - routed the pcb!  
+
+I finished routing the PCB!!( did not start a couple hours later, I fell asleep lmao ) 
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1MywicHVyIjoiYmxvYl9pZCJ9fQ==--faccf7c8f21aeb16574aaf278ac0a8940029e8e8/image.png)
+i tried to make it **AS SMALL AS POSSIBLE** - roughly 50mm long(including the usb part) and 25mm wide
+The actual PCB part is not that long, but I wanted a little extra space to put down an M3 hole to be used as a keyhole and some silkscreen stuff(including the HC logo :D) 
+for the components, the one thing I did that might bite me later on is only pick 0201 components - since I have more space that I thought I would, I may consider making some of these bigger(would love some input on that if anyone is reading these)
+I'm also using PCB edge connectors(for the USB) to be able to plug in the thing without any clunky adapters of the sort 
+I will probably take a break on this, as the only major thing I have left is building the case and preparing the BOM for PCB manufacturing(very annoying and time consuming process btw)  
+
